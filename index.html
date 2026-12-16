@@ -1,15 +1,17 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Политика конфиденциальности · NBB VPN</title>
-<meta name="description" content="Какие данные собирает приложение NBB VPN, зачем они нужны и как их удалить.">
+<title>Privacy Policy · NBB VPN</title>
+<meta name="description" content="What data the NBB VPN app collects, why it is needed and how to delete it.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F4F6F9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0C1222" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://privacy.nbbvpn.com/">
+<link rel="alternate" hreflang="en" href="https://privacy.nbbvpn.com/">
+<link rel="alternate" hreflang="ru" href="https://privacy.nbbvpn.com/ru/">
 <style>
   :root {
     --bg: #F4F6F9;
@@ -56,8 +58,11 @@
   a:hover { text-decoration-thickness: 2px; }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
   .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--tx); text-decoration: none; font-weight: 650; }
   .brand img { width: 30px; height: 30px; display: block; }
+  .lang { padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--tx2); font-size: 14px; line-height: 1.4; text-decoration: none; }
+  .lang:hover { color: var(--tx); }
 
   h1 { font-size: clamp(28px, 7.4vw, 40px); line-height: 1.15; letter-spacing: -.01em; font-weight: 700; margin: 28px 0 10px; text-wrap: balance; }
   .meta { margin: 0; color: var(--tx3); font-size: 15px; }
@@ -102,7 +107,7 @@
   }
   @media print {
     body { background: #fff; color: #000; }
-    .toc { display: none; }
+    .toc, .lang { display: none; }
     a { color: inherit; }
   }
 </style>
@@ -110,109 +115,112 @@
 <body>
 <div class="wrap">
   <header>
-    <a class="brand" href="https://nbbvpn.com"><img src="/favicon.svg" alt="" width="30" height="30">NBB VPN</a>
-    <h1>Политика конфиденциальности</h1>
-    <p class="meta">Действует с 31 октября 2026 года</p>
-    <p class="lead">Эта политика описывает, какие данные собирает приложение NBB VPN (далее «приложение») для iOS и Android, зачем они нужны и как с ними обращаемся. Разработчик приложения: Mikhail Puchkov.</p>
+    <div class="top">
+      <a class="brand" href="https://nbbvpn.com"><img src="/favicon.svg" alt="" width="30" height="30">NBB VPN</a>
+      <a class="lang" href="/ru/" hreflang="ru" lang="ru">Русский</a>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective October 31, 2026</p>
+    <p class="lead">This policy describes what data the NBB VPN app (the “app”) for iOS and Android collects, why it is needed and how we handle it. App developer: Mikhail Puchkov.</p>
   </header>
 
   <main>
     <div class="box" role="note" aria-labelledby="short">
-      <p class="label" id="short">Коротко</p>
+      <p class="label" id="short">In short</p>
       <ul class="checks">
-        <li>Мы не собираем ваше имя, телефон, почту, местоположение и контакты.</li>
-        <li>Мы не записываем, какие сайты вы открываете, и не храним содержимое вашего трафика.</li>
-        <li>Мы не продаём данные и не передаём их рекламодателям.</li>
-        <li>В приложении нет рекламы и трекеров.</li>
+        <li>We do not collect your name, phone number, email, location or contacts.</li>
+        <li>We do not record which websites you visit and do not store the content of your traffic.</li>
+        <li>We do not sell data or share it with advertisers.</li>
+        <li>The app contains no ads and no trackers.</li>
       </ul>
     </div>
 
     <nav class="box toc" aria-labelledby="toc">
-      <p class="label" id="toc">Содержание</p>
+      <p class="label" id="toc">Contents</p>
       <ol>
-        <li><a href="#collect"><span class="n">1</span><span class="t">Что собирает приложение</span></a></li>
-        <li><a href="#not-collect"><span class="n">2</span><span class="t">Что приложение не собирает</span></a></li>
-        <li><a href="#purpose"><span class="n">3</span><span class="t">Зачем нужны данные</span></a></li>
-        <li><a href="#sharing"><span class="n">4</span><span class="t">Передача третьим лицам</span></a></li>
-        <li><a href="#storage"><span class="n">5</span><span class="t">Хранение и удаление</span></a></li>
-        <li><a href="#security"><span class="n">6</span><span class="t">Безопасность</span></a></li>
-        <li><a href="#children"><span class="n">7</span><span class="t">Дети</span></a></li>
-        <li><a href="#changes"><span class="n">8</span><span class="t">Изменения</span></a></li>
-        <li><a href="#contacts"><span class="n">9</span><span class="t">Контакты</span></a></li>
+        <li><a href="#collect"><span class="n">1</span><span class="t">What the app collects</span></a></li>
+        <li><a href="#not-collect"><span class="n">2</span><span class="t">What the app does not collect</span></a></li>
+        <li><a href="#purpose"><span class="n">3</span><span class="t">Why the data is needed</span></a></li>
+        <li><a href="#sharing"><span class="n">4</span><span class="t">Sharing with third parties</span></a></li>
+        <li><a href="#storage"><span class="n">5</span><span class="t">Storage and deletion</span></a></li>
+        <li><a href="#security"><span class="n">6</span><span class="t">Security</span></a></li>
+        <li><a href="#children"><span class="n">7</span><span class="t">Children</span></a></li>
+        <li><a href="#changes"><span class="n">8</span><span class="t">Changes</span></a></li>
+        <li><a href="#contacts"><span class="n">9</span><span class="t">Contact</span></a></li>
       </ol>
     </nav>
 
     <section id="collect">
-      <h2><span class="n">1</span>Что собирает приложение</h2>
-      <h3>Данные устройства</h3>
-      <p>При первом запуске приложение регистрирует устройство на нашем сервере и получает случайный идентификатор. Вместе с ним сохраняются: платформа (iOS или Android), версия приложения, версия операционной системы, модель устройства и язык интерфейса, а также время последнего обращения. Идентификатор не связан с вашим Apple ID, номером телефона или иными персональными данными.</p>
-      <h3>Добавленные вами подписки и ключи</h3>
-      <p>Ссылки на подписки и ключи подключения, которые вы добавляете в приложение, сохраняются на сервере, чтобы приложение могло обновлять список серверов и восстанавливать его. Сохраняются также сведения, которые сообщает поставщик подписки: остаток трафика, срок действия, список серверов. Избранные серверы сохраняются, чтобы показывать их первыми.</p>
-      <h3>Технические события подключения</h3>
-      <p>Приложение отправляет короткие сведения о подключении: к какому серверу, удалось ли подключиться, задержка и текст ошибки, если она возникла. Они нужны, чтобы находить и исправлять неработающие серверы. Содержимое трафика и посещаемые сайты в эти сведения не входят.</p>
-      <h3>Обращения в поддержку</h3>
-      <p>Если вы пишете в поддержку из приложения, сохраняется текст обращения и, если вы приложили их, журналы работы приложения.</p>
-      <h3>Технические журналы сервера</h3>
-      <p>Как любой интернет-сервис, наш сервер ведёт технические журналы запросов. В них может попадать IP-адрес, с которого пришёл запрос приложения. Журналы используются только для обеспечения работы и защиты сервиса и хранятся ограниченное время.</p>
+      <h2><span class="n">1</span>What the app collects</h2>
+      <h3>Device data</h3>
+      <p>When you first launch the app, it registers the device on our server and receives a random identifier. Along with it we store the platform (iOS or Android), the app version, the operating system version, the device model and the interface language, as well as the time of the last request. The identifier is not linked to your Apple ID, phone number or any other personal data.</p>
+      <h3>Subscriptions and keys you add</h3>
+      <p>Subscription links and connection keys that you add to the app are stored on the server so that the app can update the server list and restore it. We also store the information provided by the subscription provider: remaining traffic, expiration date and the server list. Favorite servers are stored so that they can be shown first.</p>
+      <h3>Technical connection events</h3>
+      <p>The app sends brief information about connections: which server was used, whether the connection succeeded, the latency and the error text if an error occurred. This is needed to find and fix servers that do not work. The content of your traffic and the websites you visit are not included in this information.</p>
+      <h3>Support requests</h3>
+      <p>If you contact support from the app, we store the text of your request and, if you choose to attach them, the app logs.</p>
+      <h3>Server technical logs</h3>
+      <p>Like any internet service, our server keeps technical request logs. They may contain the IP address from which the app’s request was sent. The logs are used only to operate and protect the service and are kept for a limited time.</p>
     </section>
 
     <section id="not-collect">
-      <h2><span class="n">2</span>Что приложение не собирает</h2>
+      <h2><span class="n">2</span>What the app does not collect</h2>
       <ul>
-        <li>имя, телефон, адрес электронной почты, контакты;</li>
-        <li>точное или приблизительное местоположение;</li>
-        <li>историю посещённых сайтов, поисковые запросы и содержимое трафика;</li>
-        <li>рекламные идентификаторы; приложение не отслеживает вас в других приложениях и на сайтах.</li>
+        <li>your name, phone number, email address or contacts;</li>
+        <li>your precise or approximate location;</li>
+        <li>your browsing history, search queries or the content of your traffic;</li>
+        <li>advertising identifiers; the app does not track you across other apps and websites.</li>
       </ul>
     </section>
 
     <section id="purpose">
-      <h2><span class="n">3</span>Зачем нужны данные</h2>
+      <h2><span class="n">3</span>Why the data is needed</h2>
       <ul>
-        <li>чтобы приложение работало: показывало серверы из ваших подписок и подключалось к ним;</li>
-        <li>чтобы находить и устранять сбои и неработающие серверы;</li>
-        <li>чтобы отвечать на обращения в поддержку.</li>
+        <li>to make the app work: show the servers from your subscriptions and connect to them;</li>
+        <li>to find and fix failures and servers that do not work;</li>
+        <li>to respond to support requests.</li>
       </ul>
-      <p class="note">Данные не используются для рекламы и не продаются.</p>
+      <p class="note">The data is not used for advertising and is not sold.</p>
     </section>
 
     <section id="sharing">
-      <h2><span class="n">4</span>Передача третьим лицам</h2>
-      <p>Мы не передаём данные третьим лицам, кроме случаев, когда этого требует закон.</p>
-      <p>Когда приложение загружает подписку, запрос уходит поставщику этой подписки по указанной вами ссылке; вместе с ним передаётся идентификатор устройства и его модель, чтобы поставщик мог учитывать число подключённых устройств. Как поставщик подписки обрабатывает эти данные, определяется его собственной политикой.</p>
+      <h2><span class="n">4</span>Sharing with third parties</h2>
+      <p>We do not share data with third parties, except when required by law.</p>
+      <p>When the app loads a subscription, the request goes to the provider of that subscription at the link you specified. It includes the device identifier and model so that the provider can count the number of connected devices. How the subscription provider processes this data is governed by its own policy.</p>
     </section>
 
     <section id="storage">
-      <h2><span class="n">5</span>Хранение и удаление</h2>
-      <p>Данные хранятся, пока вы пользуетесь приложением. Подписку или ключ можно удалить в самом приложении, тогда они удаляются и с сервера.</p>
-      <p>Чтобы удалить все данные, связанные с вашим устройством, напишите в поддержку: мы удалим их в течение 30 дней. Удаление приложения с устройства само по себе не удаляет данные с сервера.</p>
+      <h2><span class="n">5</span>Storage and deletion</h2>
+      <p>Data is kept while you use the app. You can delete a subscription or a key in the app itself, and it is then deleted from the server as well.</p>
+      <p>To delete all data associated with your device, contact support: we will delete it within 30 days. Deleting the app from your device does not by itself delete the data from the server.</p>
     </section>
 
     <section id="security">
-      <h2><span class="n">6</span>Безопасность</h2>
-      <p>Обмен данными между приложением и сервером идёт по защищённому соединению (HTTPS). Доступ к серверу есть только у разработчика.</p>
+      <h2><span class="n">6</span>Security</h2>
+      <p>Data between the app and the server is exchanged over a secure connection (HTTPS). Only the developer has access to the server.</p>
     </section>
 
     <section id="children">
-      <h2><span class="n">7</span>Дети</h2>
-      <p>Приложение не предназначено специально для детей и сознательно не собирает данные детей.</p>
+      <h2><span class="n">7</span>Children</h2>
+      <p>The app is not specifically intended for children and does not knowingly collect data from children.</p>
     </section>
 
     <section id="changes">
-      <h2><span class="n">8</span>Изменения</h2>
-      <p>Если политика изменится, новая версия будет опубликована на этой странице с новой датой вступления в силу.</p>
+      <h2><span class="n">8</span>Changes</h2>
+      <p>If this policy changes, the new version will be published on this page with a new effective date.</p>
     </section>
 
     <section id="contacts">
-      <h2><span class="n">9</span>Контакты</h2>
-      <p>Вопросы о данных и запросы на удаление: поддержка в Telegram <a href="https://t.me/nbbvpn_support">@nbbvpn_support</a> или чат на сайте <a href="https://nbbvpn.com">nbbvpn.com</a>.</p>
+      <h2><span class="n">9</span>Contact</h2>
+      <p>For questions about your data and deletion requests, contact our support on Telegram at <a href="https://t.me/nbbvpn_support">@nbbvpn_support</a> or use the chat on our website <a href="https://nbbvpn.com">nbbvpn.com</a>.</p>
     </section>
   </main>
 
   <footer>
     <span>NBB VPN · Mikhail Puchkov · 2026</span>
-    <nav aria-label="Связь">
-      <a href="https://t.me/nbbvpn_support">Поддержка в Telegram</a>
+    <nav aria-label="Contact">
+      <a href="https://t.me/nbbvpn_support">Support on Telegram</a>
       <a href="https://nbbvpn.com">nbbvpn.com</a>
     </nav>
   </footer>
